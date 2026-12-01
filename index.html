@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>After the Bell — The market closes. Your life doesn't.</title>
+  <meta name="description" content="A stock-trading game set in Seoul, 2027. Read the news, the analysts and the board, place your orders, and face the result when the market closes. Coming to PC.">
+  <meta name="theme-color" content="#0b1024">
+  <!-- After publishing, replace every [SITE_URL] with the real address, e.g. https://name.github.io/AfterTheBell-Site -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="After the Bell">
+  <meta property="og:title" content="After the Bell — The market closes. Your life doesn't.">
+  <meta property="og:description" content="A stock-trading game set in Seoul, 2027. Read the news, the analysts and the board, place your orders, and face the result when the market closes. Coming to PC.">
+  <meta property="og:url" content="https://hedra22501-code.github.io/AfterTheBell-Site/">
+  <meta property="og:image" content="https://hedra22501-code.github.io/AfterTheBell-Site/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="After the Bell — The market closes. Your life doesn't.">
+  <meta name="twitter:description" content="A stock-trading game set in Seoul, 2027. Read the news, the analysts and the board, place your orders, and face the result when the market closes. Coming to PC.">
+  <meta name="twitter:image" content="https://hedra22501-code.github.io/AfterTheBell-Site/assets/img/og-image.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon-180.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+  <div class="topbar">
+    <div class="ticker" role="region" tabindex="0" aria-label="Headlines from the game" data-i18n-aria="a11y.ticker">
+      <div class="ticker-run"><ul>
+        <li data-i18n="ticker.1">Oil producers suddenly raise output, oil prices plunge</li>
+        <li data-i18n="ticker.2">Rumor: overseas concert tickets not selling?</li>
+        <li data-i18n="ticker.3">Dollar soars to ₩1,420 as foreigners dump Korean stocks</li>
+        <li data-i18n="ticker.4">Cosmetics used by an overseas star sell out</li>
+        <li data-i18n="ticker.5">Chipmakers look for detours as conflict blocks routes</li>
+        <li data-i18n="ticker.6">New game's first week far beats forecasts</li>
+        <li data-i18n="ticker.7">Shipyard union goes on full strike</li>
+        <li data-i18n="ticker.8">Big ship order raises hopes for warship exports too</li>
+      </ul></div>
+    </div>
+    <div id="lang" role="group" aria-label="Language" data-i18n-aria="a11y.lang"></div>
+  </div>
+
+  <main id="main">
+    <section class="hero">
+      <picture>
+        <source media="(max-width: 959px)" type="image/webp" srcset="assets/img/poster_mobile.webp" width="840" height="1000">
+        <source media="(max-width: 959px)" srcset="assets/img/poster_mobile.jpg" width="840" height="1000">
+        <source type="image/webp" srcset="assets/img/poster_landscape_1920x1080.webp">
+        <img class="hero-art" src="assets/img/poster_landscape_1920x1080.jpg" width="1920" height="1080" fetchpriority="high" alt="Pixel art: a person seen from behind, trading at a glowing monitor in a dark room with Seoul at night outside the window." data-i18n-alt="hero.alt">
+      </picture>
+      <div class="hero-copy">
+        <h1><img src="assets/img/logo.webp" width="900" height="300" alt="After the Bell"></h1>
+        <p class="tagline" data-i18n="hero.tagline">The market closes. Your life doesn't.</p>
+        <p class="voice" data-i18n="hero.voice">Seoul, 2027.
+Your account: ₩5,000,000.
+Your goal: retire at 35.</p>
+        <p class="cta"><a class="btn" href="#trailer" data-i18n="hero.watch">Watch trailer</a><small data-i18n="hero.platform">Coming to PC</small></p>
+      </div>
+    </section>
+
+    <section id="trailer" class="wrap" aria-labelledby="h-trailer">
+      <header class="sec-head"><svg class="zig" viewBox="0 0 124 20" aria-hidden="true"><path class="up" d="M2 16L34 16"/><path class="up" d="M34 16L50 4"/><path class="dn" d="M50 4L62 14"/><path class="up" d="M62 14L74 14"/><path class="up" d="M74 14L104 3"/></svg><h2 id="h-trailer" data-i18n="trailer.title">Trailer</h2></header>
+      <div id="trailer-slot" class="screen"><img src="assets/img/poster_landscape_1920x1080.webp" width="1920" height="1080" loading="lazy" alt=""><p data-i18n="trailer.soon">Trailer coming soon</p></div>
+    </section>
+
+    <section class="wrap" aria-labelledby="h-believe">
+      <header class="sec-head"><svg class="zig" viewBox="0 0 124 20" aria-hidden="true"><path class="dn" d="M2 4L22 16"/><path class="up" d="M22 16L36 8"/><path class="dn" d="M36 8L48 16"/><path class="up" d="M48 16L70 3"/><path class="up" d="M70 3L110 3"/></svg><h2 id="h-believe" data-i18n="believe.title">Who do you believe?</h2></header>
+      <p class="lead" data-i18n="believe.lead">Three voices reach your desk. None of them is always right.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card-top"><img class="px icon" src="assets/img/icon-news.png" width="48" height="48" alt="" loading="lazy"><h3 data-i18n="believe.news.title">News</h3></div>
+          <picture><source type="image/webp" srcset="assets/shots/news-800.webp"><img src="assets/shots/news-800.jpg" width="800" height="450" loading="lazy" alt="News" data-i18n-alt="believe.news.title"></picture>
+          <p data-i18n="believe.news.text">Headlines tell you what already happened.</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><img class="px icon" src="assets/img/icon-analyst.png" width="48" height="48" alt="" loading="lazy"><h3 data-i18n="believe.analyst.title">Analysts</h3></div>
+          <picture><source type="image/webp" srcset="assets/shots/report-800.webp"><img src="assets/shots/report-800.jpg" width="800" height="450" loading="lazy" alt="Analysts" data-i18n-alt="believe.analyst.title"></picture>
+          <p data-i18n="believe.analyst.text">Confident, sometimes wrong — and every call is on the record.</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><img class="px icon" src="assets/img/icon-board.png" width="48" height="48" alt="" loading="lazy"><h3 data-i18n="believe.board.title">The Board</h3></div>
+          <picture><source type="image/webp" srcset="assets/shots/board-800.webp"><img src="assets/shots/board-800.jpg" width="800" height="450" loading="lazy" alt="The Board" data-i18n-alt="believe.board.title"></picture>
+          <p data-i18n="believe.board.text">Cheering yesterday, furious today.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="h-feat">
+      <header class="sec-head"><svg class="zig" viewBox="0 0 124 20" aria-hidden="true"><path class="up" d="M2 14L30 14"/><path class="up" d="M30 14L44 6"/><path class="dn" d="M44 6L58 16"/><path class="up" d="M58 16L72 10"/><path class="dn" d="M72 10L88 17"/><path class="up" d="M88 17L116 4"/></svg><h2 id="h-feat" data-i18n="feat.title">What you'll play</h2></header>
+      <div class="feats">
+        <article class="feat">
+          <div class="feat-media"><video class="loop" muted loop playsinline preload="none" width="960" height="540" poster="assets/video/loop-result.jpg" aria-label="The closing reveal" data-i18n-aria="feat.1.title"><source src="assets/video/loop-result.mp4" type="video/mp4"></video></div>
+          <div class="feat-copy"><span class="num" aria-hidden="true">01</span><h3 data-i18n="feat.1.title">The closing reveal</h3><p data-i18n="feat.1.text">A tug-of-war bar drags your result between red and blue, one stock at a time. It overshoots, hesitates, creeps closer. Then it slams into place.</p></div>
+        </article>
+        <article class="feat">
+          <div class="feat-media"><video class="loop px" muted loop playsinline preload="none" width="960" height="540" poster="assets/video/loop-fx-spike.jpg" aria-label="Events that shake the market" data-i18n-aria="feat.2.title"><source src="assets/video/loop-fx-spike.webm" type="video/webm"><source src="assets/video/loop-fx-spike.mp4" type="video/mp4"></video><div class="pair"><video class="loop px" muted loop playsinline preload="none" width="960" height="540" poster="assets/video/loop-defense-export.jpg" aria-label="Events that shake the market" data-i18n-aria="feat.2.title"><source src="assets/video/loop-defense-export.webm" type="video/webm"><source src="assets/video/loop-defense-export.mp4" type="video/mp4"></video><video class="loop px" muted loop playsinline preload="none" width="960" height="540" poster="assets/video/loop-oil-glut-ship.jpg" aria-label="Events that shake the market" data-i18n-aria="feat.2.title"><source src="assets/video/loop-oil-glut-ship.webm" type="video/webm"><source src="assets/video/loop-oil-glut-ship.mp4" type="video/mp4"></video></div></div>
+          <div class="feat-copy"><span class="num" aria-hidden="true">02</span><h3 data-i18n="feat.2.title">Events that shake the market</h3><p data-i18n="feat.2.text">Arms exports, a plunging won, an oil glut. Big news breaks in pixel animation, and whole industries move with it.</p></div>
+        </article>
+        <article class="feat">
+          <div class="feat-media"><picture><source type="image/webp" srcset="assets/shots/analyst-800.webp"><img src="assets/shots/analyst-800.jpg" width="800" height="450" loading="lazy" alt="Analysts who can be wrong" data-i18n-alt="feat.3.title"></picture></div>
+          <div class="feat-copy"><span class="num" aria-hidden="true">03</span><h3 data-i18n="feat.3.title">Analysts who can be wrong</h3><p data-i18n="feat.3.text">Thirteen analysts sell you their view. Each report is judged against the price on the day it was written.</p></div>
+        </article>
+        <article class="feat">
+          <div class="feat-media"><picture><source type="image/webp" srcset="assets/img/window.webp"><img class="px" src="assets/img/window.jpg" width="690" height="388" loading="lazy" alt="Pixel art: Seoul at night through the apartment window." data-i18n-alt="feat.4.alt"></picture></div>
+          <div class="feat-copy"><span class="num" aria-hidden="true">04</span><span class="tag" data-i18n="feat.4.tag">In development</span><h3 data-i18n="feat.4.title">A life outside the chart</h3><p data-i18n="feat.4.text">Marriage, a new job, and then retirement. What you choose in the market changes your life. What you choose in life shakes your portfolio.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="h-shots">
+      <header class="sec-head"><svg class="zig" viewBox="0 0 124 20" aria-hidden="true"><path class="up" d="M2 16L26 5"/><path class="dn" d="M26 5L40 12"/><path class="up" d="M40 12L58 12"/><path class="up" d="M58 12L74 4"/><path class="dn" d="M74 4L96 16"/><path class="up" d="M96 16L110 16"/></svg><h2 id="h-shots" data-i18n="shots.title">Screenshots</h2></header>
+      <p class="lead" data-i18n="shots.hint">Select one to enlarge. Use ← → to browse, Esc to close.</p>
+      <ul class="shots">
+        <li><a href="assets/shots/main.webp" data-caption="shots.1"><picture><source type="image/webp" srcset="assets/shots/main-800.webp"><img src="assets/shots/main-800.jpg" width="800" height="450" loading="lazy" alt="Your trading desk" data-i18n-alt="shots.1"></picture><span data-i18n="shots.1">Your trading desk</span></a></li>
+        <li><a href="assets/shots/order.webp" data-caption="shots.2"><picture><source type="image/webp" srcset="assets/shots/order-800.webp"><img src="assets/shots/order-800.jpg" width="800" height="450" loading="lazy" alt="Placing an order" data-i18n-alt="shots.2"></picture><span data-i18n="shots.2">Placing an order</span></a></li>
+        <li><a href="assets/shots/news.webp" data-caption="shots.3"><picture><source type="image/webp" srcset="assets/shots/news-800.webp"><img src="assets/shots/news-800.jpg" width="800" height="450" loading="lazy" alt="The news list" data-i18n-alt="shots.3"></picture><span data-i18n="shots.3">The news list</span></a></li>
+        <li><a href="assets/shots/event.webp" data-caption="shots.4"><picture><source type="image/webp" srcset="assets/shots/event-800.webp"><img src="assets/shots/event-800.jpg" width="800" height="450" loading="lazy" alt="A big event breaks" data-i18n-alt="shots.4"></picture><span data-i18n="shots.4">A big event breaks</span></a></li>
+        <li><a href="assets/shots/report.webp" data-caption="shots.5"><picture><source type="image/webp" srcset="assets/shots/report-800.webp"><img src="assets/shots/report-800.jpg" width="800" height="450" loading="lazy" alt="An analyst report" data-i18n-alt="shots.5"></picture><span data-i18n="shots.5">An analyst report</span></a></li>
+        <li><a href="assets/shots/board.webp" data-caption="shots.6"><picture><source type="image/webp" srcset="assets/shots/board-800.webp"><img src="assets/shots/board-800.jpg" width="800" height="450" loading="lazy" alt="The board" data-i18n-alt="shots.6"></picture><span data-i18n="shots.6">The board</span></a></li>
+        <li><a href="assets/shots/result.webp" data-caption="shots.7"><picture><source type="image/webp" srcset="assets/shots/result-800.webp"><img src="assets/shots/result-800.jpg" width="800" height="450" loading="lazy" alt="The result, locked in" data-i18n-alt="shots.7"></picture><span data-i18n="shots.7">The result, locked in</span></a></li>
+        <li><a href="assets/shots/ship.webp" data-caption="shots.8"><picture><source type="image/webp" srcset="assets/shots/ship-800.webp"><img src="assets/shots/ship-800.jpg" width="800" height="450" loading="lazy" alt="Good news, for now" data-i18n-alt="shots.8"></picture><span data-i18n="shots.8">Good news, for now</span></a></li>
+      </ul>
+    </section>
+
+    <section class="wrap" aria-labelledby="h-log">
+      <header class="sec-head"><svg class="zig" viewBox="0 0 124 20" aria-hidden="true"><path class="up" d="M2 6L40 6"/><path class="dn" d="M40 6L54 16"/><path class="up" d="M54 16L74 5"/><path class="dn" d="M74 5L88 12"/><path class="up" d="M88 12L118 3"/></svg><h2 id="h-log" data-i18n="log.title">Devlog</h2></header>
+      <div class="logs">
+        <article class="log"><time datetime="2026-11-30">2026.11.30</time><h3 data-i18n="log.2.title">Shipping an English build in a week</h3><p data-i18n="log.2.text">We let the game play itself in English for 25 days and logged every Korean string that reached the screen: 291 at first, zero at the end. Captions had been measured by Korean letter widths, so English sat off-center and the tails of its g's were cut off. Industry names ran into their percentages. Rumor cards had a RUMOR badge and a title starting with “Rumor:”, so the big title dropped it.</p></article>
+        <article class="log"><time datetime="2026-11-27">2026.11.27</time><h3 data-i18n="log.1.title">Making the result reveal feel heavy</h3><p data-i18n="log.1.text">Our first reveal just counted the number up. Now a tug-of-war bar swings both ways, and each stock pulls it in turn. Near the final total it wanders, closes in, and stops one cell short. Then it all lands in one frame: the bar snaps in, the lit cells turn white, the window drops three pixels, and nothing moves for 0.08 seconds. Small turns skip most of it.</p></article>
+        <article class="log"><time datetime="2026-11-26">2026.11.26</time><h3 data-i18n="log.3.title">Who checks the analysts?</h3><p data-i18n="log.3.text">An analyst could be right and still look wrong, because a report showed only the price on the day you read it. Now each report shows the price on the day it was written, the price today, and where the call stands: running, right or wrong. Reports on a news event also have a deadline, so a story that drags on no longer delays the verdict.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="h-team">
+      <header class="sec-head"><svg class="zig" viewBox="0 0 124 20" aria-hidden="true"><path class="up" d="M2 16L20 9"/><path class="dn" d="M20 9L34 16"/><path class="up" d="M34 16L64 16"/><path class="up" d="M64 16L86 4"/><path class="up" d="M86 4L114 4"/></svg><h2 id="h-team" data-i18n="team.title">Team</h2></header>
+      <p class="lead" data-i18n="team.lead">Three people, building After the Bell in Unity.</p>
+      <ul class="team">
+        <li class="member" data-member="0"><img class="px" src="assets/img/avatar-1.png" width="96" height="96" alt="" loading="lazy"><h3>[NAME 1]</h3><p>[ROLE 1]</p></li>
+        <li class="member" data-member="1"><img class="px" src="assets/img/avatar-2.png" width="96" height="96" alt="" loading="lazy"><h3>[NAME 2]</h3><p>[ROLE 2]</p></li>
+        <li class="member" data-member="2"><img class="px" src="assets/img/avatar-3.png" width="96" height="96" alt="" loading="lazy"><h3>[NAME 3]</h3><p>[ROLE 3]</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <p><span data-i18n="foot.contact">Contact</span>: <a id="email">[TEAM EMAIL]</a></p>
+        <p><a class="btn ghost" href="assets/AfterTheBell_PressKit.zip" download data-i18n="foot.press">Download press kit (ZIP)</a></p>
+      </div>
+      <div class="fine">
+        <p><span data-i18n="foot.font">Font: Galmuri © 2019–2025 Lee Minseo, SIL Open Font License 1.1.</span> <a href="assets/fonts/ofl.md" data-i18n="foot.license">Read the license</a></p>
+        <p data-i18n="foot.copy">© 2026 After the Bell team</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" aria-labelledby="lb-caption">
+    <div class="lb-bar"><span id="lb-count"></span><span id="lb-caption"></span><button type="button" id="lb-close" aria-label="Close" data-i18n-aria="lb.close">×</button></div>
+    <img id="lb-img" alt="">
+    <button type="button" id="lb-prev" aria-label="Previous screenshot" data-i18n-aria="lb.prev">←</button>
+    <button type="button" id="lb-next" aria-label="Next screenshot" data-i18n-aria="lb.next">→</button>
+  </dialog>
+
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
