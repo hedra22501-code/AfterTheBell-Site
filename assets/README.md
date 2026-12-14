@@ -21,16 +21,16 @@
 
 | 파일 | 크기 | 어디에 쓰이나 |
 |---|---|---|
-| `img/poster_landscape_1920x1080.jpg` / `.webp` | 1920×1080 | 첫 화면, 트레일러 자리 |
+| `img/poster_notext_1920x1080.jpg` / `.webp` | 1920×1080 | 첫 화면, 트레일러 자리 (원본: `D:\주식게임\ART\Poster\poster_landscape_1920x1080_noLetters_RE.png`) |
 | `img/poster_mobile.jpg` / `.webp` | 840×1000 | 휴대폰 첫 화면 (포스터 오른쪽을 자름) |
-| `img/logo.png` / `logo.webp` | 2172×724 / 1080×360 | 휴대폰 첫 화면 (`.png`는 원본 보관) |
-| `img/window.jpg` / `.webp` | 690×388 | 핵심 재미 04 (게임 방 그림의 창문) |
+| `img/logo.png` / `logo.webp` | 2186×573 / 1080×283 | 첫 화면 로고 (원본: `D:\주식게임\ART\Logo\Logo_RE.png`에서 빈 테두리만 자름) |
+| `img/jieun.png` / `.webp`, `img/junho.png` / `.webp` | 480×480 | 핵심 재미 04 인물 (원본: `D:\주식게임\Character\`의 웃는 얼굴) |
 | `img/og-image.png` | 1200×630 | 링크 미리보기 |
 | `img/favicon-32.png` `favicon-180.png` | 32, 180 | 브라우저 탭, 휴대폰 홈 화면 |
 | `video/loop-*.mp4` / `.webm` / `.jpg` | 960×540 | 핵심 재미 02 (사건 3개) |
 | `shots/이름.webp` | 1448×814 | 스크린샷 크게 보기 (게임 속 모니터만 자름) |
 | `shots/이름-800.webp` / `.jpg` | 800×450 | 작은 스크린샷 (창 부분만 자름) |
 | `fonts/galmuri*.woff2`, `ofl.md` | — | 글꼴(영문·자주 쓰는 한글 2,350자)과 라이선스 |
-| `AfterTheBell_PressKit.zip` | — | 로고, 포스터, 스크린샷 원본 9장(1920×1080 PNG) |
+| `AfterTheBell_PressKit.zip` | — | 새 로고, 글자 없는 포스터, 지은·준호 초상, 스크린샷 원본 9장(1920×1080 PNG) |
 
 포스터나 로고를 바꾸면 `.webp`, `poster_mobile`, `og-image.png`, Press kit도 다시 만들어야 합니다.
