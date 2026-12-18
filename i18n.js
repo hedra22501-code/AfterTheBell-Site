@@ -36,7 +36,6 @@ window.I18N = {
     "hero.alt": "Pixel art: a person seen from behind, trading at a glowing monitor in a dark room with Seoul at night outside the window.",
 
     "trailer.title": "Trailer",
-    "trailer.soon": "Trailer coming soon",
 
     "believe.title": "Who do you believe?",
     "believe.lead": "Three voices reach your desk. None of them is always right.",
@@ -67,6 +66,15 @@ window.I18N = {
     "feat.4.junho.alt": "Pixel portrait of Junho, smiling, in a dark hoodie.",
     "feat.4.who.name": "???",
     "feat.4.who.alt": "Black silhouette of a character not yet revealed.",
+    "feat.5.title": "In development",
+    "feat.5.text": "A character trait tree, community memes and more are on the way to make the game even richer.",
+    "feat.5.wip": "In development",
+    "feat.5.tree": "Trait tree",
+    "feat.5.meme": "Community memes",
+    "feat.5.tree.alt": "Draft of the character trait tree: four branches (aggressive, steady, informed, community) around the player, labels in Korean.",
+    "feat.5.meme.alt": "Pixel-art community meme: a chimpanzee smoking a cigarette.",
+    "feat.5.soon": "???",
+    "feat.5.soon.alt": "A white question mark on black: more on the way.",
 
     "shots.title": "Screenshots",
     "shots.hint": "Select one to enlarge. Use ← → to browse, Esc to close.",
@@ -127,7 +135,6 @@ window.I18N = {
     "hero.alt": "픽셀 그림: 창밖으로 서울의 밤이 보이는 어두운 방에서, 빛나는 모니터 앞에 앉아 주식을 보는 사람의 뒷모습.",
 
     "trailer.title": "트레일러",
-    "trailer.soon": "트레일러 준비 중",
 
     "believe.title": "누구를 믿을까?",
     "believe.lead": "세 가지 목소리가 책상에 도착합니다. 늘 맞는 목소리는 없습니다.",
@@ -158,6 +165,15 @@ window.I18N = {
     "feat.4.junho.alt": "픽셀 초상: 어두운 후드티를 입고 웃는 준호.",
     "feat.4.who.name": "???",
     "feat.4.who.alt": "아직 공개되지 않은 인물의 검은 실루엣.",
+    "feat.5.title": "개발 중",
+    "feat.5.text": "캐릭터 특성 트리, 커뮤니티 짤 등 다양한 것들을 추가해 게임을 더욱 풍성하게 만들 예정입니다.",
+    "feat.5.wip": "개발 중",
+    "feat.5.tree": "특성 트리",
+    "feat.5.meme": "커뮤니티 짤",
+    "feat.5.tree.alt": "캐릭터 특성 트리 시안: 플레이어를 가운데 두고 공격형, 안정형, 정보형, 커뮤니티형 네 갈래.",
+    "feat.5.meme.alt": "픽셀아트 커뮤니티 짤: 담배 피우는 침팬지.",
+    "feat.5.soon": "???",
+    "feat.5.soon.alt": "검은 바탕에 흰 물음표: 더 많은 것이 준비 중입니다.",
 
     "shots.title": "스크린샷",
     "shots.hint": "누르면 크게 볼 수 있습니다. ← → 로 넘기고 Esc로 닫습니다.",

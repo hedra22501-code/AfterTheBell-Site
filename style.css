@@ -109,7 +109,7 @@ main > .wrap { padding-top: 88px; }
 .lead { max-width: 62ch; margin: -12px 0 24px; color: var(--ink-2); }
 
 .screen { position: relative; aspect-ratio: 16 / 9; border: 3px solid var(--edge); background: #000; overflow: hidden; }
-.screen img, .screen iframe { display: block; width: 100%; height: 100%; object-fit: cover; border: 0; }
+.screen img, .screen iframe, .screen video { display: block; width: 100%; height: 100%; object-fit: cover; border: 0; }
 .screen img { opacity: .5; }
 .screen p { position: absolute; inset: auto 0 12%; padding: 0 12px; text-align: center; font: 700 36px/1.3 var(--head); text-shadow: 0 3px 0 #000; }
 
@@ -146,6 +146,15 @@ main > .wrap { padding-top: 88px; }
 .person figcaption { padding: 10px 12px 14px; }
 .person span { display: block; color: var(--ink-2); font-size: 15px; }
 .feat-copy h3 { margin-bottom: 12px; }
+/* 05: in development. The words on top, the three pictures below at the same height (columns in the ratio of their widths) */
+.feat.feat-wide { grid-template-columns: 1fr; gap: 16px; }   /* words to pictures as close as title to words */
+.feat-wide .feat-media { order: 2; }
+.dev { display: grid; grid-template-columns: minmax(0, 1.004fr) minmax(0, 1.777fr) minmax(0, 1fr); gap: 16px; max-width: 760px; }
+.dev figure { margin: 0; }
+.dev-pic { position: relative; }
+.feat-media .dev img { border: 0; outline: 3px solid var(--edge); outline-offset: -3px; }
+.wip { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 2px 8px; font: 14px/1.4 var(--head); color: var(--lamp); background: rgba(5, 8, 20, .85); border: 2px solid var(--edge); }
+.dev figcaption { margin-top: 8px; color: var(--ink-2); }
 
 .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .shots a { display: block; color: var(--ink-2); text-decoration: none; }
@@ -211,6 +220,8 @@ footer { margin-top: 96px; padding: 40px 0 48px; background: var(--dark); border
   .person { display: grid; grid-template-columns: 96px 1fr; align-items: center; }
   .person figcaption { padding: 8px 14px; }
   .person span { white-space: nowrap; }
+  .dev { grid-template-columns: 1fr 1fr; grid-auto-flow: dense; gap: 12px; }
+  .dev figure:nth-child(2) { grid-column: span 2; }
   .person b { font-size: 22px; }
   #lang button { min-width: 44px; }
   /* phones: the picture full width, the arrows side by side under it */
